@@ -1,0 +1,4 @@
+networkx
+matplotlib
+scipy        # Often required by networkx for advanced layouts
+pyvis        # For interactive HTML graphs (optional but recommended)
